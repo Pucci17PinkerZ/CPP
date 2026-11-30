@@ -7,7 +7,7 @@ int main(void)
 	ClapTrap	c("LePen");
 
 	std::cout << "=== building a FragTrap (watch the construction chain) ===" << std::endl;
-	FragTrap	f("Franky");
+	FragTrap	f("Franky V");
 
 	std::cout << "=== FragTrap starting stats (100/100/30) ===" << std::endl;
 	std::cout << "f: " << f.getHitPoints() << " hp, " << f.getEnergyPoints()
